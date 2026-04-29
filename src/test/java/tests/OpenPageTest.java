@@ -9,6 +9,7 @@ public class OpenPageTest extends BaseTest {
         @Test
         public void openTest() {
             String title = driver.getTitle();
-            Assert.assertTrue(title.contains("Google")); //перевіряє, що сторінка успішно відкрилась через перевірку title
+            Assert.assertTrue(title.contains("Google"));
+            System.out.println("Hello");//перевіряє, що сторінка успішно відкрилась через перевірку title
         }
     }
